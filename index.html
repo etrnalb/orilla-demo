@@ -239,34 +239,61 @@
           <h2>Something for every hour.</h2>
           <p class="menu-hint"><span class="pulse"></span>Tap any drink to pour it</p>
           <div class="menu-grid">
-            <article class="card tilt">
-              <h3>De Casa</h3>
-              <p class="note">House drinks with house-made syrups</p>
-              <ul><li><button class="pour" type="button" data-drink="Cielito">Cielito</button></li><li><button class="pour" type="button" data-drink="Café de Olla">Café de Olla</button></li><li><button class="pour" type="button" data-drink="Choco Krispis">Choco Krispis</button></li><li><button class="pour" type="button" data-drink="Fresas con Crema">Fresas con Crema</button></li><li><button class="pour" type="button" data-drink="Tiramisú">Tiramisú</button></li><li><button class="pour" type="button" data-drink="Glorias">Glorias</button></li><li><button class="pour" type="button" data-drink="Mazapán">Mazapán</button></li><li><button class="pour" type="button" data-drink="La Güera">La Güera</button></li><li><button class="pour" type="button" data-drink="PinPon">PinPon</button></li><li><button class="pour" type="button" data-drink="Brown Sugar">Brown Sugar</button></li><li><button class="pour" type="button" data-drink="Plátano">Plátano</button></li><li><button class="pour" type="button" data-drink="Horchata">Horchata</button></li></ul>
+            <article class="card card-wide tilt">
+              <h3>Favoritos</h3>
+              <p class="note">House drinks with house-made syrups and cold foams</p>
+              <ul class="favs"><li class="fav"><button class="pour" type="button" data-drink="Cielito">Cielito</button><span>Cookie butter &amp; marshmallow spread, cookie butter syrup &amp; cold foam, torched marshmallow, graham crackers</span><em>Make it a matcha</em></li><li class="fav"><button class="pour" type="button" data-drink="Fresas con Crema">Fresas con Crema</button><span>A matcha: strawberry purée, condensed-milk cold foam, lechera</span></li><li class="fav"><button class="pour" type="button" data-drink="Glorias">Glorias</button><span>Butter pecan syrup, dulce de leche cold foam, pecan crumbs</span><em>Make it a matcha</em></li><li class="fav"><button class="pour" type="button" data-drink="Horchata">Horchata</button><span>House horchata syrup &amp; cold foam, espresso</span><em>Make it a matcha</em></li><li class="fav"><button class="pour" type="button" data-drink="Tiramisú">Tiramisú</button><span>Tiramisu syrup &amp; cold foam, bizcocho, cocoa powder</span></li><li class="fav"><button class="pour" type="button" data-drink="Choco Krispis">Choco Krispis</button><span>Mocha syrup &amp; cold foam, Choco Krispis cereal</span></li><li class="fav"><button class="pour" type="button" data-drink="Mazapán">Mazapán</button><span>Mazapán syrup &amp; cold foam, mazapán crumbs, dulce de leche</span><em>Make it a matcha</em></li><li class="fav"><button class="pour" type="button" data-drink="La Güera">La Güera</button><span>Caramel &amp; vanilla syrup, caramel drizzle, half &amp; half</span><em>Make it a matcha</em></li><li class="fav"><button class="pour" type="button" data-drink="Brown Sugar">Brown Sugar</button><span>Brown sugar shaken with espresso</span></li><li class="fav"><button class="pour" type="button" data-drink="Café de Olla">Café de Olla</button><span>Coffee made with piloncillo, cinnamon &amp; spices, plus espresso</span></li></ul>
+              <p class="note more">Also: <button class="pour" type="button" data-drink="PinPon">PinPon</button> <button class="pour" type="button" data-drink="Plátano">Plátano</button> <button class="pour" type="button" data-drink="Sugar Cookie">Sugar Cookie</button></p>
             </article>
             <article class="card tilt">
-              <h3>Café</h3>
-              <p class="note">The classics</p>
-              <ul><li><button class="pour" type="button" data-drink="Espresso">Espresso</button></li><li><button class="pour" type="button" data-drink="Cortado">Cortado</button></li><li><button class="pour" type="button" data-drink="Americano">Americano</button></li><li><button class="pour" type="button" data-drink="Cappuccino">Cappuccino</button></li><li><button class="pour" type="button" data-drink="Latte">Latte</button></li><li><button class="pour" type="button" data-drink="Chai">Chai</button></li></ul>
-              <h3 class="mt">Matcha</h3>
-              <ul><li><button class="pour" type="button" data-drink="Matcha">Matcha</button></li></ul>
+              <h3>Café a su orden</h3>
+              <p class="note">Make it your way</p>
+              <ul><li><button class="pour" type="button" data-drink="Espresso">Espresso</button></li><li><button class="pour" type="button" data-drink="Americano">Americano</button></li><li><button class="pour" type="button" data-drink="Cortado">Cortado</button></li><li><button class="pour" type="button" data-drink="Latte">Latte</button></li><li><button class="pour" type="button" data-drink="Cappuccino">Cappuccino</button></li><li><button class="pour" type="button" data-drink="Matcha">Matcha</button></li><li><button class="pour" type="button" data-drink="Vanilla Chai">Vanilla Chai</button></li><li><button class="pour" type="button" data-drink="Spicy Chai">Spicy Chai</button></li></ul>
+              <dl class="opts">
+                <dt>Leche</dt><dd>Whole, 2%, almond, oat, coconut, half &amp; half</dd>
+                <dt>Jarabe</dt><dd>House-made vanilla, mocha, caramel, cookie butter, butter pecan, tiramisu, mazapán, café de olla, gingerbread, banana bread</dd>
+                <dt>Espuma</dt><dd>Cold foam: vanilla, mocha, lechera, cookie butter</dd>
+                <dt>Sizes</dt><dd>Iced 12, 16, 24 oz · Hot 10, 12, 16 oz</dd>
+              </dl>
             </article>
             <article class="card tilt">
-              <h3>Sin Cafeína</h3>
+              <h3>Refreshers</h3>
+              <ul class="favs">
+                <li class="fav"><button class="pour" type="button" data-drink="La Chismosa">La Chismosa</button><span>Lemon, orange, strawberry</span></li>
+                <li class="fav"><button class="pour" type="button" data-drink="Beso del Sol">Beso del Sol</button><span>Lemon, orange, cranberry, Tajín</span></li>
+                <li class="fav"><button class="pour" type="button" data-drink="Limonada">Limonada</button><span>Made with freshly squeezed lemons</span></li>
+                <li class="fav"><button class="pour" type="button" data-drink="Horchata Refresher">Horchata</button><span>House-made horchata</span></li>
+              </ul>
+              <h3 class="mt">Sin Cafeína</h3>
               <p class="note">No caffeine, safe for kids, hot or iced</p>
               <ul><li><button class="pour" type="button" data-drink="Champurrado">Champurrado</button></li><li><button class="pour" type="button" data-drink="Chocolate Mexicano">Chocolate Mexicano</button></li></ul>
-              <h3 class="mt">Refreshers</h3>
-              <ul><li><button class="pour" type="button" data-drink="Beso del Sol">Beso del Sol</button></li><li><button class="pour" type="button" data-drink="La Chismosa">La Chismosa</button></li><li><button class="pour" type="button" data-drink="Limonada">Limonada</button></li></ul>
+              <h3 class="mt">Teas</h3>
+              <p class="note">Hot tea, from Earl Grey to lavender. Ask your barista. Smoothies coming soon.</p>
             </article>
             <article class="card tilt">
-              <h3>Pan Tostado &amp; Sandwiches</h3>
-              <ul><li class="food">AvoCielo</li><li class="food">Ciabatta</li><li class="food">Turkey Delight</li></ul>
+              <h3>Pan Tostado</h3>
+              <p class="note">On sourdough toast</p>
+              <ul class="favs">
+                <li class="fav food"><b>AvoCielo</b><span>Avocado, everything seasoning</span></li>
+                <li class="fav food"><b>AvoFeta</b><span>Avocado, feta, cherry tomatoes</span></li>
+                <li class="fav food"><b>Fresas y Miel</b><span>Cream cheese, strawberry slices, sweet honey</span></li>
+                <li class="fav food"><b>Burrata Trufada</b><span>Avocado, burrata, a hint of truffle oil</span></li>
+                <li class="fav food"><b>A la Nutella</b><span>Nutella, strawberries, banana slices</span></li>
+              </ul>
+              <h3 class="mt">Sandwiches</h3>
+              <ul class="favs">
+                <li class="fav food"><b>Ciabatta Primavera</b><span>Ham, mozzarella, spring mix, pesto</span></li>
+                <li class="fav food"><b>Turkey Delight</b><span>Turkey ham, lettuce, American cheese, tomatoes, cucumbers</span></li>
+              </ul>
               <h3 class="mt">Bakery</h3>
-              <p class="note">Baked fresh daily by <a href="https://www.instagram.com/coastalbakeshop/" target="_blank" rel="noopener">@coastalbakeshop</a>, first come, first served.</p>
+              <p class="note">Delivered fresh every morning by <a href="https://www.instagram.com/coastalbakeshop/" target="_blank" rel="noopener">@coastalbakeshop</a>, first come, first served.</p>
             </article>
             <article class="card card-accent tilt">
               <h3>Galena Park Exclusives</h3>
-              <ul><li><button class="pour" type="button" data-drink="Ferrero">Ferrero</button></li><li><button class="pour" type="button" data-drink="Toasted Coco">Toasted Coco</button></li></ul>
+              <ul class="favs">
+                <li class="fav"><button class="pour" type="button" data-drink="Ferrero">Ferrero</button><span>Sea salt caramel sauce, Ferrero Rocher, hazelnut cold foam</span></li>
+                <li class="fav"><button class="pour" type="button" data-drink="Toasted Coconut">Toasted Coconut</button><span>Toasted coconut syrup &amp; cold foam</span></li>
+              </ul>
             </article>
           </div>
         </div>

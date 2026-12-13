@@ -31,19 +31,19 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
  *   extra      : 'cereal' | 'strawberry' | 'cookies' | null
  */
 const DRINKS = [
-  { name: 'Cielito', tag: 'La firma de la casa', desc: 'The house signature, named for the sky. Order it once and you’ll be back.',
+  { name: 'Cielito', tag: 'La firma de la casa', desc: 'Cookie butter and marshmallow, cookie butter cold foam, torched marshmallow and graham crackers.',
     bottom: '#3f2416', mid: '#c9a27e', foam: '#fbf4ea', swirl: null, dust: '#8a4a22', extra: null },
-  { name: 'Café de Olla', tag: 'Tradición', desc: 'Old-school Mexican coffee brewed with cinnamon and piloncillo.',
+  { name: 'Café de Olla', tag: 'Tradición', desc: 'Coffee made with piloncillo, cinnamon and spices, plus a shot of espresso.',
     bottom: '#2e180d', mid: '#7a4a2c', foam: null, swirl: null, dust: '#8a4a22', extra: null },
-  { name: 'Choco Krispis', tag: 'De casa', desc: 'Inspired by the cereal-bowl classic. Chocolatey, creamy, a little nostalgic.',
+  { name: 'Choco Krispis', tag: 'De casa', desc: 'Mocha syrup and mocha cold foam, topped with Choco Krispis cereal.',
     bottom: '#3e2416', mid: '#a8775a', foam: '#f6ecdf', swirl: null, dust: '#4a2a18', extra: 'cereal' },
-  { name: 'Fresas con Crema', tag: 'De casa', desc: 'Strawberries and cream, the Mexican dessert, poured into a cup.',
-    bottom: '#d9576d', mid: '#f6c9cf', foam: '#fff4f2', swirl: '#f2a7b3', dust: '#e2394f', extra: 'strawberry' },
-  { name: 'Tiramisú', tag: 'De casa', desc: 'Coffee, cream and a heavy dusting of cocoa. The Italian classic, made de casa.',
+  { name: 'Fresas con Crema', tag: 'Matcha', desc: 'Matcha over strawberry purée, with condensed-milk cold foam and lechera.',
+    bottom: '#d9576d', mid: '#8fb85a', foam: '#fff8ee', swirl: '#e86a82', dust: '#e2394f', extra: 'strawberry' },
+  { name: 'Tiramisú', tag: 'De casa', desc: 'Tiramisu syrup and cold foam, bizcocho and a dusting of cocoa.',
     bottom: '#4a2a1a', mid: '#d9b48f', foam: '#fbf3e6', swirl: null, dust: '#5b3a26', extra: 'cookies' },
-  { name: 'Matcha', tag: 'Matcha', desc: 'Bright green and stone-ground, poured over cold milk.',
+  { name: 'Matcha', tag: 'Matcha', desc: 'Matcha your way, with any milk, house-made syrup or cold foam. Most favoritos come as a matcha too.',
     bottom: '#f1ede0', mid: '#86b24e', foam: '#eef5e2', swirl: '#7aa84a', dust: '#6f9c3e', extra: null },
-  { name: 'Beso del Sol', tag: 'Refresher', desc: 'A sunrise-colored refresher for hot Pasadena days.',
+  { name: 'Beso del Sol', tag: 'Refresher', desc: 'Lemon, orange and cranberry with a Tajín rim. A refresher for hot Texas days.',
     bottom: '#ff5a2e', mid: '#ffb347', foam: null, swirl: null, dust: '#ff5a2e', extra: null },
 ];
 
@@ -493,7 +493,7 @@ function pourLook(d, instant = false) {
  * drinks that aren't in the photos are educated guesses: confirm with the shop. */
 const LOOKS = Object.fromEntries(DRINKS.map((d) => [d.name, d]));
 Object.assign(LOOKS, {
-  'Horchata':           { bottom: '#d9c29b', mid: '#f1e6d0', foam: null, dust: '#a0612c' },
+  'Horchata':           { bottom: '#4a2a1a', mid: '#e6d3b0', foam: '#fbf3e4', dust: '#a0612c' },
   'Glorias':            { bottom: '#6b3f1f', mid: '#c99a6a', foam: '#f7eddc', dust: '#7a4a22' },
   'Mazapán':            { bottom: '#a77b52', mid: '#e3c9a3', foam: '#fbf1e2', dust: '#c49a6c' },
   'La Güera':           { bottom: '#c79a5e', mid: '#f2e2c4', foam: '#fffaf0', dust: '#e2c084' },
@@ -505,13 +505,16 @@ Object.assign(LOOKS, {
   'Americano':          { bottom: '#1f1008', mid: '#4a2a18', foam: null },
   'Cappuccino':         { bottom: '#3f2416', mid: '#c9a27e', foam: '#fbf4ea', dust: '#5b3a26' },
   'Latte':              { bottom: '#4a2a1a', mid: '#dcc0a0', foam: '#fbf4ea' },
-  'Chai':               { bottom: '#93643a', mid: '#dcb98c', foam: '#fbf1e2', dust: '#8a4a22' },
   'Champurrado':        { bottom: '#341c10', mid: '#6b4128', foam: null, dust: '#8a4a22' },
   'Chocolate Mexicano': { bottom: '#3e2416', mid: '#7a4a30', foam: '#f6ecdf', dust: '#8a4a22' },
   'La Chismosa':        { bottom: '#c0325a', mid: '#ff9cbc', foam: null },
   'Limonada':           { bottom: '#e3cb3c', mid: '#fff3a8', foam: null },
-  'Ferrero':            { bottom: '#3e2416', mid: '#a8775a', foam: '#f6ecdf', dust: '#c9a24a', extra: 'cereal' },
-  'Toasted Coco':       { bottom: '#5a3420', mid: '#e3cfb0', foam: '#fffaf2', dust: '#b98a5a' },
+  'Ferrero':            { bottom: '#3e2416', mid: '#a8775a', foam: '#d9b88a', dust: '#c9a24a', extra: 'cereal' },
+  'Toasted Coconut':    { bottom: '#5a3420', mid: '#e3cfb0', foam: '#fffaf2', dust: '#b98a5a' },
+  'Vanilla Chai':       { bottom: '#93643a', mid: '#e6caa0', foam: '#fbf1e2', dust: '#8a4a22' },
+  'Spicy Chai':         { bottom: '#8a4f28', mid: '#d4a777', foam: '#fbf1e2', dust: '#a0461e' },
+  'Sugar Cookie':       { bottom: '#7a5236', mid: '#efdcc0', foam: '#fffaf2', dust: '#e9c98f', extra: 'cookies' },
+  'Horchata Refresher': { bottom: '#e6d6b8', mid: '#f6efe0', foam: null, dust: '#a0612c' },
 });
 
 const pourName = document.getElementById('pour-name');
@@ -523,8 +526,8 @@ document.querySelectorAll('.pour').forEach((btn) => {
     btn.classList.add('active');
     current = -1; // let the showcase re-apply its drink when scrolled back
     pourLook(look);
-    if (pourName && pourName.textContent !== btn.dataset.drink) {
-      pourName.textContent = btn.dataset.drink;
+    if (pourName && pourName.textContent !== btn.textContent) {
+      pourName.textContent = btn.textContent;
       gsap.fromTo(pourName, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power3.out' });
     }
   };
